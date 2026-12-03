@@ -8,9 +8,30 @@ Based in **Australia 🇦🇺**.
 
 ## Engineering Focus
 
+<p>
+  <img src="./assets/icons/logo-js.svg" width="40" height="40" alt="JavaScript" />&nbsp;
+  <img src="./assets/icons/logo-html.svg" width="40" height="40" alt="HTML" />&nbsp;
+  <img src="./assets/icons/logo-css.svg" width="40" height="40" alt="CSS" />
+  &nbsp;
+  <img src="./assets/icons/logo-react.svg" width="40" height="40" alt="React" />
+  <img src="./assets/icons/logo-nextjs.svg" width="40" height="40" alt="Next.js" />&nbsp;
+  <img src="./assets/icons/logo-typescript.svg" width="40" height="40" alt="Typescript" />&nbsp;
+  <img src="./assets/icons/logo-nodejs.svg" width="40" height="40" alt="Node.js" />&nbsp;
+  <img src="./assets/icons/logo-express.svg" width="40" height="40" alt="Express.js" />&nbsp;
+  <img src="./assets/icons/logo-postgresql.svg" width="40" height="40" alt="PostgreSQL" />&nbsp;
+  <img src="./assets/icons/logo-prisma.svg" width="40" height="40" alt="Prisma" />&nbsp;
+  <img src="./assets/icons/logo-bash.svg" width="40" height="40" alt="Bash" />&nbsp;
+  <img src="./assets/icons/logo-linux.svg" width="40" height="40" alt="Linux" />&nbsp;
+  <img src="./assets/icons/logo-ubuntu.svg" width="40" height="40" alt="Ubuntu" />
+  <img src="./assets/icons/logo-docker.svg" width="40" height="40" alt="Docker" />&nbsp;
+  <img src="./assets/icons/logo-git.svg" width="40" height="40" alt="Git" />&nbsp;
+  <img src="./assets/icons/logo-vsCode.svg" width="40" height="40" alt="VSCode" />&nbsp;
+
+</p>
+
 | Area            | Technologies                                                                  |
 | :-------------- | :---------------------------------------------------------------------------- |
-| **Frontend**    | React, Next.js, JavaScript, HTML5, CSS3                                       |
+| **Frontend**    | React, Next.js, JavaScript, HTML5, CSS3 <p></p>                               |
 | **Backend**     | Node.js, Express, REST APIs                                                   |
 | **Data**        | PostgreSQL, Prisma                                                            |
 | **Engineering** | Authentication, Authorization, API Design, Testing, Deployment                |
